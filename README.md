@@ -36,6 +36,16 @@ zinit light matheus-poli/zsh-claude-code
 
 Restart your shell or `source ~/.zshrc`.
 
+### antidote
+
+Requires [antidote](https://github.com/mattmc3/antidote). Add to your `~/.zsh_plugins.txt`:
+
+```text
+matheus-poli/zsh-claude-code
+```
+
+Restart your shell or `source ~/.zshrc`.
+
 ### oh-my-zsh
 
 If you use [oh-my-zsh](https://ohmyz.sh/), clone into the custom plugins dir:
